@@ -1,14 +1,14 @@
 # 光学光路设计台
 
-供组内试用与反馈的 Windows 桌面软件。当前测试版：**V5.9**。
+光学光路设计台 Windows 桌面客户版，当前公开下载版本为 **V5.70.26**。
 
 ## 下载和运行
 
-1. 打开 [Releases 最新版](https://github.com/zhangyufeng-123/optical-workbench/releases/latest)，下载 Windows x64 `.exe`。
-2. 双击运行，无需安装 Node.js 或额外配置开发环境。
+1. 打开 [Releases 最新版](https://github.com/zhangyufeng-123/optical-workbench/releases/latest)，下载 **Optical-Workbench-V5.70.26-Windows-x64.zip**。
+2. 完整解压 ZIP，双击其中的 EXE 进入工作台。首次启动可试用 24 小时。
 3. 使用前保存自己的工程；更新程序时先导出工程 JSON 备份。
 
-发布页中的 EXE 是可直接使用的程序。GitHub 自动附带的 **Source code** 压缩包是开发源码。
+客户版 ZIP 内含中文使用说明、英文 Quick Start 和第三方组件许可。发布页另附 **SHA256SUMS.txt** 供校验。GitHub 自动生成的 **Source code** 压缩包对应本仓库公开源码。
 
 ## 反馈问题
 
