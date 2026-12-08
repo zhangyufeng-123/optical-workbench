@@ -15,7 +15,7 @@
     "test:portable": "node verify-portable.cjs"
   },
   "devDependencies": {
-    "electron": "45.3.3",
+    "electron": "45.6.1",
     "electron-builder": "26.18.0",
     "esbuild": "0.28.2"
   },
@@ -51,5 +51,14 @@
   },
   "engines": {
     "node": ">=24"
+  },
+  "overrides": {
+    "minimatch@>=7 <11.0.1": "11.0.10",
+    "app-builder-lib@26.18.0": {
+      "tar": "8.1.4",
+      "node-gyp@12.4.0": {
+        "tar": "7.5.24"
+      }
+    }
   }
 }
