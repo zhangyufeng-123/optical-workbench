@@ -26,6 +26,8 @@ jobs:
           cache: npm
       - name: Install locked dependencies
         run: npm ci
+      - name: Verify native module rebuild against Electron
+        run: node qa/native-rebuild-smoke.cjs
       - name: Run logic regression checks
         run: npm test
       - name: Build offline web application
